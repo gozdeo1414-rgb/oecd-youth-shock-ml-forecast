@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="460" viewBox="0 0 860 460">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="45" y="45" font-family="Arial, sans-serif" font-size="21" font-weight="bold" fill="#111827">Top 10 OECD Economies by Projected Youth Unemployment Risk (2026)</text>
+<text x="45" y="70" font-family="Arial, sans-serif" font-size="13.5" fill="#4b5563">Ridge Regression out-of-sample forecast (%) vs. baseline actual rate (Test R² = 0.86, MAE = 1.67 pp)</text>
+<rect x="45" y="90" width="14" height="14" rx="2" fill="#1d4ed8"/>
+<text x="65" y="102" font-family="Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#1f2937">Projected 2026 Rate (%)</text>
+<rect x="235" y="90" width="14" height="14" rx="2" fill="#dc2626"/>
+<text x="255" y="102" font-family="Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#dc2626">Turkiye (Inflation Shock Outlier)</text>
+<text x="198" y="144" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#111827">Spain</text>
+<rect x="210" y="128" width="438.2" height="21" rx="3" fill="#1d4ed8"/>
+<text x="656.2" y="143" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1d4ed8">25.28% (Base: 26.6%)</text>
+<text x="198" y="174" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#111827">Sweden</text>
+<rect x="210" y="158" width="409.9" height="21" rx="3" fill="#1d4ed8"/>
+<text x="627.9" y="173" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1d4ed8">23.65% (Base: 24.3%)</text>
+<text x="198" y="204" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#111827">Luxembourg</text>
+<rect x="210" y="188" width="381.0" height="21" rx="3" fill="#1d4ed8"/>
+<text x="599.0" y="203" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1d4ed8">21.98% (Base: 21.7%)</text>
+<text x="198" y="234" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#111827">Greece</text>
+<rect x="210" y="218" width="367.8" height="21" rx="3" fill="#1d4ed8"/>
+<text x="585.8" y="233" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1d4ed8">21.22% (Base: 22.4%)</text>
+<text x="198" y="264" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#111827">Portugal</text>
+<rect x="210" y="248" width="365.7" height="21" rx="3" fill="#1d4ed8"/>
+<text x="583.7" y="263" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1d4ed8">21.10% (Base: 21.8%)</text>
+<text x="198" y="294" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#111827">Turkiye</text>
+<rect x="210" y="278" width="362.3" height="21" rx="3" fill="#dc2626"/>
+<text x="580.3" y="293" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#dc2626">20.90% (Base: 16.3%)</text>
+<text x="198" y="324" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#111827">Chile</text>
+<rect x="210" y="308" width="352.2" height="21" rx="3" fill="#1d4ed8"/>
+<text x="570.2" y="323" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1d4ed8">20.32% (Base: 21.0%)</text>
+<text x="198" y="354" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#111827">Italy</text>
+<rect x="210" y="338" width="346.0" height="21" rx="3" fill="#1d4ed8"/>
+<text x="564.0" y="353" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1d4ed8">19.96% (Base: 20.2%)</text>
+<text x="198" y="384" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#111827">Colombia</text>
+<rect x="210" y="368" width="342.5" height="21" rx="3" fill="#1d4ed8"/>
+<text x="560.5" y="383" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1d4ed8">19.76% (Base: 19.4%)</text>
+<text x="198" y="414" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#111827">Costa Rica</text>
+<rect x="210" y="398" width="340.3" height="21" rx="3" fill="#1d4ed8"/>
+<text x="558.3" y="413" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1d4ed8">19.63% (Base: 20.5%)</text>
+<line x1="210" y1="118" x2="210" y2="430" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="45" y="450" font-family="Arial, sans-serif" font-size="11.5" fill="#6b7280">Source: World Bank / ILOSTAT 38-Country OECD Panel (2000–2024). Youth unemployment ages 15–24.</text>
+</svg>

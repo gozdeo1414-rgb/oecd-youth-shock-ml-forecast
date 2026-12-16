@@ -1,0 +1,39 @@
+iso3,country,baseline_year,baseline_youth_unemp_pct,baseline_inflation_pct,baseline_gdp_growth_pct,tertiary_enrollment_pct,predicted_2026_youth_unemp_pct,projected_change_pts,risk_tier
+ESP,Spain,2024,26.63,2.77,3.67,93.77,25.28,-1.35,Severe_Structural_Risk
+SWE,Sweden,2024,24.34,2.84,1.99,84.0,23.65,-0.69,Severe_Structural_Risk
+LUX,Luxembourg,2024,21.69,2.05,0.36,22.41,21.98,0.29,Severe_Structural_Risk
+GRC,Greece,2024,22.38,2.74,2.09,165.36,21.22,-1.16,Severe_Structural_Risk
+PRT,Portugal,2024,21.77,2.42,2.7,78.4,21.1,-0.67,Severe_Structural_Risk
+TUR,Turkiye,2024,16.29,58.51,3.48,112.74,20.9,4.61,Severe_Structural_Risk
+CHL,Chile,2024,20.99,4.3,2.81,108.32,20.32,-0.67,Severe_Structural_Risk
+ITA,Italy,2024,20.25,0.98,1.06,78.46,19.96,-0.29,Elevated_Vulnerability
+COL,Colombia,2024,19.41,6.61,1.49,57.68,19.76,0.35,Elevated_Vulnerability
+CRI,Costa Rica,2024,20.48,-0.41,4.08,31.47,19.63,-0.85,Elevated_Vulnerability
+EST,Estonia,2024,19.26,3.52,0.11,65.67,19.62,0.36,Elevated_Vulnerability
+SVK,Slovak Republic,2024,19.0,2.76,1.94,54.47,18.93,-0.07,Elevated_Vulnerability
+FRA,France,2024,18.6,2.0,1.5,71.77,18.48,-0.12,Elevated_Vulnerability
+FIN,Finland,2024,18.68,1.58,0.99,110.3,18.36,-0.32,Elevated_Vulnerability
+BEL,Belgium,2024,17.34,3.14,1.1,81.14,17.45,0.11,Elevated_Vulnerability
+HUN,Hungary,2024,15.09,3.7,0.71,61.4,15.66,0.57,Elevated_Vulnerability
+NZL,New Zealand,2024,14.04,2.92,-0.87,77.24,14.9,0.86,Elevated_Vulnerability
+GBR,United Kingdom,2024,14.32,3.27,1.04,78.41,14.7,0.38,Elevated_Vulnerability
+LVA,Latvia,2024,13.61,1.27,0.47,83.14,13.97,0.36,Elevated_Vulnerability
+CAN,Canada,2024,13.28,2.38,2.05,76.55,13.42,0.14,Elevated_Vulnerability
+LTU,Lithuania,2024,13.69,0.72,2.98,75.62,13.41,-0.28,Elevated_Vulnerability
+NOR,Norway,2024,12.13,3.18,1.42,95.5,12.45,0.32,Resilient_Low_Risk
+DNK,Denmark,2024,11.79,1.38,3.86,78.96,11.48,-0.31,Resilient_Low_Risk
+AUT,Austria,2024,10.43,2.94,-0.29,92.61,11.3,0.87,Resilient_Low_Risk
+SVN,Slovenia,2024,11.03,1.97,2.03,79.53,11.28,0.25,Resilient_Low_Risk
+POL,Poland,2024,10.66,3.79,3.25,80.91,10.8,0.14,Resilient_Low_Risk
+IRL,Ireland,2024,10.44,2.11,3.62,77.59,10.37,-0.07,Resilient_Low_Risk
+ISL,Iceland,2024,8.78,5.86,-0.9,83.19,10.27,1.49,Resilient_Low_Risk
+CZE,Czechia,2024,9.2,2.44,1.25,65.36,9.93,0.73,Resilient_Low_Risk
+AUS,Australia,2024,9.41,3.17,1.26,108.42,9.88,0.47,Resilient_Low_Risk
+NLD,Netherlands,2024,8.78,3.35,1.07,85.54,9.53,0.75,Resilient_Low_Risk
+USA,United States,2024,8.92,2.95,2.79,84.66,9.2,0.28,Resilient_Low_Risk
+CHE,Switzerland,2024,8.24,1.06,1.39,73.54,8.82,0.58,Resilient_Low_Risk
+DEU,Germany,2024,6.6,2.26,0.0,76.71,7.74,1.14,Resilient_Low_Risk
+ISR,Israel,2024,6.16,3.07,0.95,54.38,7.33,1.17,Resilient_Low_Risk
+MEX,Mexico,2024,5.76,4.72,1.46,48.2,7.04,1.28,Resilient_Low_Risk
+KOR,"Korea, Rep.",2024,6.43,2.32,2.19,111.85,6.79,0.36,Resilient_Low_Risk
+JPN,Japan,2024,3.93,2.74,-0.24,65.22,5.46,1.53,Resilient_Low_Risk

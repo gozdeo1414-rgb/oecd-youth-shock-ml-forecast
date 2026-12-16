@@ -1,0 +1,2 @@
+train_n,test_n,test_rmse,test_mae,test_r2,coef_intercept,coef_lag_unemp,coef_lag_inf,coef_lag_gdp,coef_lag_tertiary
+798,114,2.412,1.672,0.8589,1.9696,0.925,0.0946,-0.249,-0.0072
